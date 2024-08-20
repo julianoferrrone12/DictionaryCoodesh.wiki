@@ -1,6 +1,6 @@
-## Task Manager Docs
+## Online Dictionary Docs
 
-Crie uma aplicação web para gerenciar uma Lista de Tarefas. A aplicação deve consistir em um frontend interativo e responsivo.
+Nesse desafio você deverá desenvolver um aplicativo para listar palavras em inglês, utilizando como base a API [Free Dictionary API](https://dictionaryapi.dev/). O projeto a ser desenvolvido por você tem como objetivo exibir termos em inglês e gerenciar as palavras visualizadas, conforme indicado nos casos de uso que estão logo abaixo.
 
 ## 🔧 Requisitos Funcionais
 
