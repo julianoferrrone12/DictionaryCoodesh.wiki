@@ -21,7 +21,7 @@ A Interface do Usuário (UI) é responsável por criar uma experiência interati
 
   * Usuário clica em uma palavra para visualizar mais detalhes.
   * Usuário visualiza uma lista das palavras do dicionário.
-  * Usuário pode clicar para favoritar/desfavoritar uma tarefa.
+  * Usuário pode clicar para favoritar/desfavoritar uma palavra.
   * Usuário pode cadastrar/logar usuário.
   * Usuário pode clicar para visualizar as informações de seu usuário.
   * Usuário pode selecionar por qual página ele quer navegar.
@@ -53,7 +53,7 @@ Na idealização e construção do design da aplicação foi utilizada como pale
 
 ## 🗄️ Banco de Dados
 
-* O banco de dados armazena todas as tarefas salvas com base no data model.
+* O banco de dados lista todas as palavras salvas no banco de dados e nao api externa.
 
 * Utilizando um banco de dados não relacional como o MongoDB
 
