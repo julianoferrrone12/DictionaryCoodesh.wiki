@@ -1,6 +1,6 @@
 O projeto de alto nível de uma aplicação web para gerenciar um dicionário online é composto por três componentes principais: Interface do Usuário (UI), API e Banco de Dados. A seguir, apresento uma descrição mais detalhada de cada um desses aspectos:
 
-##🖥️ Interface do Usuário (UI)
+## 🖥️ Interface do Usuário (UI)
 
 A Interface do Usuário (UI) é responsável por criar uma experiência interativa para os usuários da aplicação. Isso inclui cadastro e login de usuários, exibição de palavras, a funcionalidade para favoritar e desfavoritar palavras, bem como o acesso à lista de palavras visualizadas. O objetivo é proporcionar uma interface intuitiva e amigável que facilite a interação com o dicionário online.
 
