@@ -26,4 +26,4 @@ Nesse desafio você deverá desenvolver um aplicativo para listar palavras em in
 - API (Node.js, PHP, C#, ou outra da sua escolha) com ou sem uso de frameworks
 - Banco de dados (Postgres, MySQL, MongoDB, etc).
 
-### ❗Utilize a barra lateral para navegar pelas paginas (Task Manager Wiki docs)
+### ❗Utilize a barra lateral para navegar pelas paginas (Online Dictionary Wiki docs)
