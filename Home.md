@@ -1,1 +1,29 @@
-Welcome to the DictionaryCoodesh wiki!
+## Task Manager Docs
+
+Crie uma aplicação web para gerenciar uma Lista de Tarefas. A aplicação deve consistir em um frontend interativo e responsivo.
+
+## 🔧 Requisitos Funcionais
+
+* Como usuário, devo ser capaz de realizar login com usuário e senha
+* Como usuário, devo ser capaz de visualizar a lista de palavras do dicionário
+* Como usuário, devo ser capaz de guardar no histórico palavras já visualizadas
+* Como usuário, devo ser capaz de visualizar o histórico de palavras já visualizadas
+* Como usuário, deve ser capaz de guardar uma palavra como favorita
+* Como usuário, deve ser capaz de apagar uma palavra favorita
+* Internamente, a API deve fazer proxy da API Free Dictionary, pois assim o front irá acessar somente a sua API
+
+## 📄 Requisitos Técnicos
+
+#### Tecnologias (Front-End):
+- Com ou sem framework (React, Angular, Vue.js, Javascript Vanilla, ou outro da sua escolha)
+- Estilização (Material UI, Semantic UI, Styled Components, etc). Ou escrever o seu proprio sob medida 👌
+- CSS Flexbox + CSS Grid
+- Design Mobile First
+- Gestão de dados (Redux, Context API, Localstorage, etc)
+- Conceitos de Programação Funcional em JS (pelo menos .map, .filter e .reduce)
+
+#### Tecnologias (Back-End):
+- API (Node.js, PHP, C#, ou outra da sua escolha) com ou sem uso de frameworks
+- Banco de dados (Postgres, MySQL, MongoDB, etc).
+
+### ❗Utilize a barra lateral para navegar pelas paginas (Task Manager Wiki docs)
