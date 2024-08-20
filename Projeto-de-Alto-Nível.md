@@ -10,7 +10,7 @@ A Interface do Usuário (UI) é responsável por criar uma experiência interati
   * Lista de palavras.
   * A palavra é um botão para mostrar mais detalhes.
   * Botão para favoritar/desfavoritar palavras.
-  * Botao para reproduzir a fonética da palavra.
+  * Botão para reproduzir a fonética da palavra.
   * **Sistema de busca dinâmica** pela palavra.
   * Abas de Palavras, Favoritas e Histórico
   * Sistema de paginação com número máximo de elementos por página e numero de páginas.
@@ -24,20 +24,22 @@ A Interface do Usuário (UI) é responsável por criar uma experiência interati
   * Usuário pode cadastrar/logar usuário.
   * Usuário pode clicar para visualizar as informações de seu usuário.
   * Usuário pode selecionar por qual página ele quer navegar.
+  * Usuário pode clicar para reproduzir a fonética das palavras.
+  * Usuário pode buscar por palavras dinamicamente e visualizar a listagem.
 
 * Design
 
-Na idealização e construção do design da aplicação foi utilizada como inspiração a própria identidade visual da Keevo. Tanto as cores e tipografia, quanto a logo, que recebeu uma releitura que faz alusão à original, foram cuidadosamente escolhidos para manter a essência dos softwares desenvolvidos pela empresa, garantindo uma experiência visual consistente e alinhada com a marca.
+Na idealização e construção do design da aplicação foi utilizada como paleta de cores: 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/83e94b82-e343-4888-b9a6-7fbc88494bcb" >
-</p>
+ * #FF914D
+ * #B46636
+ * #9e9e9e
 
 ## 🌐 API
 
 * A Api é responsável por gerenciar os requests e responses entre o cliente (user's browser) e o banco de dados.
 
-* A Api foi construída para lidar com um CRUD (Create, Read, Update, Delete) para manipular as tarefas.
+* A Api foi construída para lidar com um proxy de uma API externa e um arquivo de texto com várias palavras baixadas para o banco de dados da API desenvolvida para fazer a listagem.
 
 * Utiliza o **Swagger** para a documentação e teste da Api.
 
@@ -45,17 +47,17 @@ Na idealização e construção do design da aplicação foi utilizada como insp
 
 * Interações com a Api:
 
-  * Recebendo da parte do cliente requisições get, post, put, ou delete para manipular as tarefas.
-  * Lidando com as operações correspondentes no banco de dados (e.g., inserindo uma nova tarefa, deletando uma tarefa, etc), e retornando as respostas proporcionais.
+  * Recebendo da parte do cliente requisições get, post, ou delete para manipular a lista de palavras.
+  * Lidando com as operações correspondentes no banco de dados (e.g., listando palavras, favoritando palavras, desfavoritando palavras, etc), e retornando as respostas proporcionais.
 
 ## 🗄️ Banco de Dados
 
 * O banco de dados armazena todas as tarefas salvas com base no data model.
 
-* Utilizando um banco de dados relacional como o PostgreSQL
+* Utilizando um banco de dados não relacional como o MongoDB
 
 * Interações com o Banco de dados:
 
-  * Armazenando novas tarefas criadas pelo usuário.
-  * Retornando as tarefas salvas pelo usuário em sua interface.
-  * Deletando ou editando as notas quando solicitado pelo usuário.
+  * Criando usuário.
+  * Histórico de palavras.
+  * Palavras favoritadas.
